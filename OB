@@ -1,0 +1,15 @@
+user.name=icchiy2007
+user.email=icchiy2007@gmail.com
+gpg.program=/.codespaces/bin/gh-gpgsign
+init.defaultbranch=main
+credential.helper=/.codespaces/bin/gitcredential_github.sh
+core.repositoryformatversion=0
+core.filemode=true
+core.bare=false
+core.logallrefupdates=true
+remote.origin.url=https://github.com/icchiy2007/codespaces-railstutorial
+remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+branch.main.remote=origin
+branch.main.merge=refs/heads/main
+remote.upstream.url=https://github.com/yasslab/codespaces-railstutorial.git
+remote.upstream.fetch=+refs/heads/*:refs/remotes/upstream/*
